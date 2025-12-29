@@ -1,0 +1,813 @@
+{
+    "version": "0.4",
+    "title": "Global Kit Styles",
+    "type": "section",
+    "metadata": {
+        "template_type": "global-styles",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "additional_template_information": [
+            "These are the global theme styles configured through the Elementor Theme Styles area."
+        ],
+        "wp_page_template": "default"
+    },
+    "content": [],
+    "page_settings": {
+        "colors_enable_styleguide_preview": "yes",
+        "system_colors": [
+            {
+                "_id": "primary",
+                "title": "Primary",
+                "color": "#FE3E57"
+            },
+            {
+                "_id": "secondary",
+                "title": "Secondary",
+                "color": "#0C0B48"
+            },
+            {
+                "_id": "text",
+                "title": "Text",
+                "color": "#333333"
+            },
+            {
+                "_id": "accent",
+                "title": "Accent",
+                "color": "#121127"
+            }
+        ],
+        "custom_colors": [
+            {
+                "_id": "dd89dd0",
+                "title": "white",
+                "color": "#FFFFFF"
+            },
+            {
+                "_id": "1f30dd4",
+                "title": "Black",
+                "color": "#000000"
+            },
+            {
+                "_id": "a43a329",
+                "title": "border color ",
+                "color": "#464646"
+            },
+            {
+                "_id": "f18daf8",
+                "title": "Border color 2",
+                "color": "#F2F2F2"
+            },
+            {
+                "_id": "8900cd5",
+                "title": "Text Color 2",
+                "color": "#666666"
+            },
+            {
+                "_id": "cda14e3",
+                "title": "Header Btn bg",
+                "color": "#0D0B69"
+            },
+            {
+                "_id": "c589404",
+                "title": "Icon Color",
+                "color": "#EA4C89"
+            },
+            {
+                "_id": "0df9eed",
+                "title": "Icon Color 2",
+                "color": "#4176FA"
+            },
+            {
+                "_id": "a4b25c3",
+                "title": "Icon Color 3",
+                "color": "#A329A6"
+            },
+            {
+                "_id": "1a12c2b",
+                "title": "Shape",
+                "color": "#E7A032E6"
+            },
+            {
+                "_id": "8392272",
+                "title": "Section-Bg",
+                "color": "#070640"
+            },
+            {
+                "_id": "61b76dc",
+                "title": "Portfolio-Btn",
+                "color": "#FFFFFF59"
+            },
+            {
+                "_id": "7291803",
+                "title": "Portfolio-hover",
+                "color": "#FFFFFF8F"
+            },
+            {
+                "_id": "3614ba3",
+                "title": "Testimonials-bg",
+                "color": "#1817599C"
+            },
+            {
+                "_id": "5be0326",
+                "title": "Testimonials-img Border",
+                "color": "#353085"
+            },
+            {
+                "_id": "5d7918c",
+                "title": "Testimonials Arrow Border",
+                "color": "#5362E9"
+            },
+            {
+                "_id": "10aa317",
+                "title": "text2",
+                "color": "#8C8B8B"
+            },
+            {
+                "_id": "226a44d",
+                "title": "Footer Bg",
+                "color": "#121151"
+            },
+            {
+                "_id": "be599e7",
+                "title": "Footer Icon",
+                "color": "#385C8E"
+            },
+            {
+                "_id": "5ee3db8",
+                "title": "Footer Icon 2",
+                "color": "#03A9F4"
+            },
+            {
+                "_id": "d257169",
+                "title": "About bg",
+                "color": "#201E43"
+            },
+            {
+                "_id": "e32abe8",
+                "title": "carosel bg",
+                "color": "#25224D"
+            },
+            {
+                "_id": "1d26b98",
+                "title": "Service Icon Color",
+                "color": "#181764"
+            },
+            {
+                "_id": "212ef89",
+                "title": "Portfolio img hover",
+                "color": "#25224D66"
+            },
+            {
+                "_id": "0390e9b",
+                "title": "border color 3",
+                "color": "#FFD8DD"
+            },
+            {
+                "_id": "2540797",
+                "title": "Section-Bg 2",
+                "color": "#F9F9F9"
+            },
+            {
+                "_id": "ee5e4ca",
+                "title": "border color 4",
+                "color": "#EEEEF4"
+            },
+            {
+                "_id": "20f770f",
+                "title": "testaimonial Name",
+                "color": "#131058"
+            },
+            {
+                "_id": "ff608db",
+                "title": "Footer bottom",
+                "color": "#EEECEC"
+            },
+            {
+                "_id": "0e2d7e7",
+                "title": "condun color 4",
+                "color": "#00C9A7"
+            },
+            {
+                "_id": "0583bb7",
+                "title": "Home-5 img border",
+                "color": "#8BC34A"
+            },
+            {
+                "_id": "75e2134",
+                "title": "About img bg",
+                "color": "#121151"
+            },
+            {
+                "_id": "9a21c90",
+                "title": "Portfolio img hover 2",
+                "color": "#08084ECC"
+            },
+            {
+                "_id": "97ba211",
+                "title": "Portfolio bg",
+                "color": "#15142B"
+            },
+            {
+                "_id": "5cf2e99",
+                "title": "shape",
+                "color": "#DD002C"
+            },
+            {
+                "_id": "6ea658a",
+                "title": "About bg 2",
+                "color": "#111111"
+            },
+            {
+                "_id": "aba3f8e",
+                "title": "About bg 3",
+                "color": "#222222"
+            },
+            {
+                "_id": "8cc9aeb",
+                "title": "partner bg",
+                "color": "#181818"
+            },
+            {
+                "_id": "f8853b0",
+                "title": "Footer bg",
+                "color": "#0C0C0C"
+            },
+            {
+                "_id": "34476ee",
+                "title": "radius-ball",
+                "color": "#FE3E570D"
+            },
+            {
+                "_id": "9c90f11",
+                "title": "border color 5",
+                "color": "#E1E1E1"
+            },
+            {
+                "_id": "f1a8fac",
+                "title": "Shape 2",
+                "color": "#DD2831"
+            }
+        ],
+        "system_typography": [
+            {
+                "_id": "primary",
+                "title": "Primary",
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_weight": "400",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 14,
+                    "sizes": []
+                },
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "secondary",
+                "title": "Secondary",
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                },
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 32,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "text",
+                "title": "Text",
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_weight": "400",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                },
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 36,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "accent",
+                "title": "Accent",
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_weight": "500",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                },
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                }
+            }
+        ],
+        "custom_typography": [
+            {
+                "_id": "95b9968",
+                "title": "H1",
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 85,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 70,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 90,
+                    "sizes": []
+                },
+                "typography_line_height_tablet": {
+                    "unit": "px",
+                    "size": 80,
+                    "sizes": []
+                },
+                "typography_line_height_mobile": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                },
+                "typography_text_transform": "capitalize"
+            },
+            {
+                "_id": "bc75a62",
+                "title": "H2",
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 70,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 80,
+                    "sizes": []
+                },
+                "typography_line_height_tablet": {
+                    "unit": "px",
+                    "size": 70,
+                    "sizes": []
+                },
+                "typography_line_height_mobile": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "13cd2a4",
+                "title": "H3",
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 45,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                },
+                "typography_line_height_tablet": {
+                    "unit": "px",
+                    "size": 55,
+                    "sizes": []
+                },
+                "typography_line_height_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "8bbb61e",
+                "title": "H4",
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 35,
+                    "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                },
+                "typography_line_height_tablet": {
+                    "unit": "px",
+                    "size": 45,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "50c8383",
+                "title": "H5",
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                },
+                "typography_line_height_mobile": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "2bf1c37",
+                "title": "H6",
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 34,
+                    "sizes": []
+                }
+            },
+            {
+                "title": "Btn",
+                "_id": "1f08176",
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_text_transform": "capitalize",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.42857143,
+                    "sizes": []
+                }
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 32,
+                    "sizes": []
+                },
+                "_id": "2a53085",
+                "title": "Menu"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 27,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 34,
+                    "sizes": []
+                },
+                "_id": "bcd1f62",
+                "title": "Header Number",
+                "typography_text_decoration": "underline"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 146,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 70,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_text_transform": "capitalize",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.1,
+                    "sizes": []
+                },
+                "typography_line_height_tablet": {
+                    "unit": "px",
+                    "size": 80,
+                    "sizes": []
+                },
+                "typography_line_height_mobile": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                },
+                "_id": "d5cffab",
+                "title": "Shape 7"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 20,
+                    "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                },
+                "_id": "cd3ca8d",
+                "title": "Testaimonial Name"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 32,
+                    "sizes": []
+                },
+                "_id": "1726cb2",
+                "title": "Auother p",
+                "typography_text_transform": "capitalize"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 20,
+                    "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                },
+                "_id": "f8dbb7d",
+                "title": "Testimonials p 2"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 55,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 45,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 80,
+                    "sizes": []
+                },
+                "typography_line_height_tablet": {
+                    "unit": "px",
+                    "size": 55,
+                    "sizes": []
+                },
+                "typography_line_height_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                },
+                "_id": "ea75fcc",
+                "title": "Coustom H3"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 45,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 90,
+                    "sizes": []
+                },
+                "typography_line_height_tablet": {
+                    "unit": "px",
+                    "size": 55,
+                    "sizes": []
+                },
+                "typography_line_height_mobile": {
+                    "unit": "px",
+                    "size": 45,
+                    "sizes": []
+                },
+                "_id": "9bdb602",
+                "title": "Home 6 h1"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                },
+                "_id": "ebcfa6f",
+                "title": "Robert"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_text_transform": "capitalize",
+                "typography_text_decoration": "underline",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 34,
+                    "sizes": []
+                },
+                "_id": "a21f364",
+                "title": "Robert btn"
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Josefin Sans",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_text_transform": "none",
+                "typography_line_height": {
+                    "unit": "px",
+                    "size": 32,
+                    "sizes": []
+                },
+                "_id": "872792c",
+                "title": "author"
+            }
+        ],
+        "default_generic_fonts": "josefin Sans",
+        "page_title_selector": "h1.entry-title",
+        "hello_footer_copyright_text": "All rights reserved",
+        "activeItemIndex": 1,
+        "viewport_md": 768,
+        "viewport_lg": 1025,
+        "typography_enable_styleguide_preview": "yes",
+        "__globals__": {
+            "body_color": "globals\/colors?id=text",
+            "body_typography_typography": "globals\/typography?id=primary",
+            "h1_typography_typography": "globals\/typography?id=95b9968",
+            "h2_typography_typography": "globals\/typography?id=bc75a62",
+            "h3_typography_typography": "globals\/typography?id=13cd2a4",
+            "h4_typography_typography": "globals\/typography?id=8bbb61e",
+            "h5_typography_typography": "globals\/typography?id=50c8383",
+            "h6_typography_typography": "globals\/typography?id=2bf1c37",
+            "button_typography_typography": "globals\/typography?id=1f08176",
+            "button_text_color": "globals\/colors?id=dd89dd0",
+            "button_background_color": "globals\/colors?id=cda14e3",
+            "button_hover_background_color": "globals\/colors?id=primary"
+        },
+        "button_padding": {
+            "unit": "px",
+            "top": "17",
+            "right": "40",
+            "bottom": "13",
+            "left": "40",
+            "isLinked": false
+        },
+        "container_width": {
+            "unit": "px",
+            "size": 1320,
+            "sizes": []
+        }
+    }
+}

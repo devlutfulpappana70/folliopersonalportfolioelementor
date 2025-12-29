@@ -1,0 +1,517 @@
+{
+    "version": "0.4",
+    "title": "Folio-Portfolio Mashonary",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "160511a9",
+            "settings": {
+                "flex_direction": "column",
+                "min_height": {
+                    "unit": "px",
+                    "size": 400,
+                    "sizes": []
+                },
+                "flex_justify_content": "center",
+                "flex_align_items": "center",
+                "background_background": "classic",
+                "background_image": {
+                    "url": "https:\/\/foliokit.wpolive.com\/wp-content\/uploads\/2024\/01\/home-2-bg.jpg",
+                    "id": 365,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_position": "center center",
+                "background_attachment": "scroll",
+                "background_repeat": "no-repeat",
+                "background_size": "cover",
+                "min_height_tablet": {
+                    "unit": "px",
+                    "size": 350,
+                    "sizes": []
+                },
+                "min_height_mobile": {
+                    "unit": "px",
+                    "size": 250,
+                    "sizes": []
+                }
+            },
+            "elements": [
+                {
+                    "id": "db9bca2",
+                    "settings": {
+                        "title": "Portfolio",
+                        "title_color": "#FFFFFF",
+                        "__globals__": {
+                            "title_color": "globals\/colors?id=dd89dd0",
+                            "typography_typography": "globals\/typography?id=13cd2a4"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "1216693",
+                    "settings": {
+                        "view": "inline",
+                        "icon_list": [
+                            {
+                                "text": "Home",
+                                "selected_icon": {
+                                    "value": "",
+                                    "library": ""
+                                },
+                                "_id": "24fb14c",
+                                "link": {
+                                    "url": "https:\/\/foliokit.wpolive.com\/",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": ""
+                                }
+                            },
+                            {
+                                "text": "",
+                                "selected_icon": {
+                                    "value": "jki jki-slash-solid",
+                                    "library": "jkiticon"
+                                },
+                                "_id": "df5a4f8"
+                            },
+                            {
+                                "text": "Portfolio",
+                                "selected_icon": {
+                                    "value": "",
+                                    "library": ""
+                                },
+                                "_id": "c4ed727",
+                                "link": {
+                                    "url": "#",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": ""
+                                }
+                            }
+                        ],
+                        "space_between": {
+                            "unit": "px",
+                            "size": 8,
+                            "sizes": []
+                        },
+                        "icon_align": "center",
+                        "icon_size": {
+                            "unit": "px",
+                            "size": 23,
+                            "sizes": []
+                        },
+                        "__globals__": {
+                            "text_color": "globals\/colors?id=dd89dd0",
+                            "icon_color": "globals\/colors?id=dd89dd0",
+                            "icon_typography_typography": "globals\/typography?id=text",
+                            "text_color_hover": "globals\/colors?id=primary"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "icon-list",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "533a3ecb",
+            "settings": {
+                "flex_direction": "column",
+                "flex_justify_content": "center",
+                "flex_align_items": "center",
+                "background_background": "classic",
+                "padding": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "100",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "70",
+                    "right": "0",
+                    "bottom": "70",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "0",
+                    "bottom": "50",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "1c39656d",
+                    "settings": {
+                        "title": "Portfolio",
+                        "__globals__": {
+                            "title_color": "globals\/colors?id=accent",
+                            "typography_typography": "globals\/typography?id=95b9968"
+                        },
+                        "typography_line_height": {
+                            "unit": "em",
+                            "size": "",
+                            "sizes": []
+                        },
+                        "typography_word_spacing": {
+                            "unit": "em",
+                            "size": "",
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "12086bf1",
+                    "settings": {
+                        "margin": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "margin_mobile": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "23f5f9d4",
+                            "settings": {
+                                "sg_setting_item_show": {
+                                    "unit": "px",
+                                    "size": 4,
+                                    "sizes": []
+                                },
+                                "sg_setting_column_responsive": {
+                                    "unit": "px",
+                                    "size": 2,
+                                    "sizes": []
+                                },
+                                "sg_setting_image_height_responsive": {
+                                    "unit": "px",
+                                    "size": 570,
+                                    "sizes": []
+                                },
+                                "sg_setting_hover": "slide",
+                                "sg_setting_popup_caption": "",
+                                "sg_filter_all_label": "All",
+                                "sg_filter_list": [
+                                    {
+                                        "sg_filter_list_name": "Gallery Item",
+                                        "_id": "dccbfcb"
+                                    }
+                                ],
+                                "sg_gallery_image_size_imagesize_size": "full",
+                                "sg_gallery_list": [
+                                    {
+                                        "sg_gallery_list_image": {
+                                            "url": "https:\/\/foliokit.wpolive.com\/wp-content\/uploads\/2024\/01\/abstract-surrealism-shape-art-3d-rendering-HPFES6W.jpg",
+                                            "id": 1931,
+                                            "alt": "",
+                                            "source": "library",
+                                            "size": ""
+                                        },
+                                        "_id": "89223d2",
+                                        "sg_gallery_list_item_name": "Minimalism",
+                                        "sg_gallery_list_content": "Illustration . Art Direction",
+                                        "sg_gallery_list_link": {
+                                            "url": "https:\/\/foliokit.wpolive.com\/index.php\/template-kit\/folio-product-details\/",
+                                            "is_external": false,
+                                            "nofollow": false,
+                                            "custom_attributes": ""
+                                        }
+                                    },
+                                    {
+                                        "sg_gallery_list_image": {
+                                            "url": "https:\/\/foliokit.wpolive.com\/wp-content\/uploads\/2024\/01\/business-CMFSGF6.jpg",
+                                            "id": 1636,
+                                            "alt": "",
+                                            "source": "library",
+                                            "size": ""
+                                        },
+                                        "_id": "276b4ae",
+                                        "sg_gallery_list_item_name": "Minimalism",
+                                        "sg_gallery_list_content": "Illustration . Art Direction",
+                                        "sg_gallery_list_link": {
+                                            "url": "https:\/\/foliokit.wpolive.com\/index.php\/template-kit\/folio-product-details\/",
+                                            "is_external": false,
+                                            "nofollow": false,
+                                            "custom_attributes": ""
+                                        }
+                                    },
+                                    {
+                                        "sg_gallery_list_image": {
+                                            "url": "https:\/\/foliokit.wpolive.com\/wp-content\/uploads\/2024\/01\/minimal-background-for-cosmetic-branding-and-packa-Z52HTLD.jpg",
+                                            "id": 1637,
+                                            "alt": "",
+                                            "source": "library",
+                                            "size": ""
+                                        },
+                                        "_id": "e0ab489",
+                                        "sg_gallery_list_item_name": "Minimalism",
+                                        "sg_gallery_list_content": "Illustration . Art Direction",
+                                        "sg_gallery_list_link": {
+                                            "url": "https:\/\/foliokit.wpolive.com\/index.php\/template-kit\/folio-product-details\/",
+                                            "is_external": false,
+                                            "nofollow": false,
+                                            "custom_attributes": ""
+                                        }
+                                    },
+                                    {
+                                        "sg_gallery_list_image": {
+                                            "url": "https:\/\/foliokit.wpolive.com\/wp-content\/uploads\/2024\/01\/white-sneakers-on-pink-background-BCC3SX5.jpg",
+                                            "id": 1641,
+                                            "alt": "",
+                                            "source": "library",
+                                            "size": ""
+                                        },
+                                        "_id": "6848295",
+                                        "sg_gallery_list_item_name": "Minimalism",
+                                        "sg_gallery_list_content": "Illustration . Art Direction",
+                                        "sg_gallery_list_link": {
+                                            "url": "https:\/\/foliokit.wpolive.com\/index.php\/template-kit\/folio-product-details\/",
+                                            "is_external": false,
+                                            "nofollow": false,
+                                            "custom_attributes": ""
+                                        }
+                                    }
+                                ],
+                                "sg_loadmore_button_text": "Load More",
+                                "sg_loadmore_nomore_text": "No More Item",
+                                "st_item_hover_background_background_background": "classic",
+                                "st_icon_normal_background_background_background": "classic",
+                                "st_icon_normal_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "23",
+                                    "right": "20",
+                                    "bottom": "16",
+                                    "left": "20",
+                                    "isLinked": false
+                                },
+                                "st_icon_normal_font_size_responsive": {
+                                    "unit": "px",
+                                    "size": 20,
+                                    "sizes": []
+                                },
+                                "st_icon_hover_background_background_background": "classic",
+                                "st_search_form_placeholder": "Search Gallery Item...",
+                                "__globals__": {
+                                    "st_item_hover_background_background_color": "globals\/colors?id=212ef89",
+                                    "st_icon_normal_color_responsive": "globals\/colors?id=8392272",
+                                    "st_icon_normal_background_background_color": "globals\/colors?id=dd89dd0",
+                                    "st_icon_hover_background_background_color": "globals\/colors?id=c589404",
+                                    "st_icon_hover_color_responsive": "globals\/colors?id=dd89dd0",
+                                    "st_item_card_title_typography_content_typography_typography": "globals\/typography?id=8bbb61e",
+                                    "st_item_card_title_color_responsive": "globals\/colors?id=accent",
+                                    "st_item_card_content_typography_content_typography_typography": "globals\/typography?id=text",
+                                    "st_item_card_content_color_responsive": "globals\/colors?id=8900cd5",
+                                    "st_container_background_background_color": ""
+                                },
+                                "sg_setting_column_responsive_tablet": {
+                                    "unit": "px",
+                                    "size": 2,
+                                    "sizes": []
+                                },
+                                "sg_setting_column_responsive_mobile": {
+                                    "unit": "px",
+                                    "size": 1,
+                                    "sizes": []
+                                },
+                                "sg_setting_grid": "masonry",
+                                "sg_setting_layout": "card",
+                                "st_container_background_background_background": "classic",
+                                "st_container_background_background_color": "#FFFFFF00",
+                                "st_container_margin_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_container_boxshadow_box_shadow_box_shadow": {
+                                    "horizontal": 0,
+                                    "vertical": 0,
+                                    "blur": 0,
+                                    "spread": 0,
+                                    "color": "rgba(0, 0, 0, 0)"
+                                },
+                                "st_item_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "15",
+                                    "right": "15",
+                                    "bottom": "15",
+                                    "left": "15",
+                                    "isLinked": true
+                                },
+                                "st_item_padding_responsive_tablet": {
+                                    "unit": "px",
+                                    "top": "10",
+                                    "right": "10",
+                                    "bottom": "10",
+                                    "left": "10",
+                                    "isLinked": true
+                                },
+                                "st_item_margin_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_item_background_background_background": "classic",
+                                "st_item_background_background_color": "#02010100",
+                                "st_item_boxshadow_box_shadow_box_shadow_type": "yes",
+                                "st_item_boxshadow_box_shadow_box_shadow": {
+                                    "horizontal": 0,
+                                    "vertical": 0,
+                                    "blur": 0,
+                                    "spread": 0,
+                                    "color": "rgba(0, 0, 0, 0)"
+                                },
+                                "st_item_hover_background_background_color": "#25224D66",
+                                "st_item_card_background_background_background": "classic",
+                                "st_item_card_background_background_color": "#02010100",
+                                "st_item_card_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "5",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_item_card_title_color_responsive": "#121127",
+                                "st_item_card_title_typography_content_typography_typography": "custom",
+                                "st_item_card_title_typography_content_typography_font_family": "Josefin Sans",
+                                "st_item_card_title_typography_content_typography_font_size": {
+                                    "unit": "px",
+                                    "size": 40,
+                                    "sizes": []
+                                },
+                                "st_item_card_title_typography_content_typography_font_size_tablet": {
+                                    "unit": "px",
+                                    "size": 35,
+                                    "sizes": []
+                                },
+                                "st_item_card_title_typography_content_typography_font_weight": "600",
+                                "st_item_card_title_typography_content_typography_line_height": {
+                                    "unit": "px",
+                                    "size": 50,
+                                    "sizes": []
+                                },
+                                "st_item_card_title_typography_content_typography_line_height_tablet": {
+                                    "unit": "px",
+                                    "size": 45,
+                                    "sizes": []
+                                },
+                                "st_item_card_content_color_responsive": "#666666",
+                                "st_item_card_content_typography_content_typography_typography": "custom",
+                                "st_item_card_content_typography_content_typography_font_family": "Josefin Sans",
+                                "st_item_card_content_typography_content_typography_font_size": {
+                                    "unit": "px",
+                                    "size": 18,
+                                    "sizes": []
+                                },
+                                "st_item_card_content_typography_content_typography_font_weight": "400",
+                                "st_item_card_content_typography_content_typography_line_height": {
+                                    "unit": "px",
+                                    "size": 36,
+                                    "sizes": []
+                                },
+                                "st_icon_normal_background_background_color": "#FFFFFF",
+                                "st_icon_normal_color_responsive": "#070640",
+                                "st_icon_hover_background_background_color": "#EA4C89",
+                                "st_icon_hover_color_responsive": "#FFFFFF"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "jkit_gallery",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "1bc7dd00",
+                    "settings": {
+                        "text": "Load More",
+                        "border_radius": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "__globals__": {
+                            "typography_typography": "globals\/typography?id=1f08176",
+                            "background_color": "globals\/colors?id=primary"
+                        },
+                        "_margin": {
+                            "unit": "px",
+                            "top": "10",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_margin_tablet": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "link": {
+                            "url": "https:\/\/foliokit.wpolive.com\/index.php\/template-kit\/folio-product-details\/",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "button",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ]
+}

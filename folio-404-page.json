@@ -1,0 +1,243 @@
+{
+    "version": "0.4",
+    "title": "Folio-404 Page",
+    "type": "section",
+    "metadata": {
+        "template_type": "single-404",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "51f52400",
+            "settings": {
+                "flex_direction": "column",
+                "min_height": {
+                    "unit": "px",
+                    "size": 400,
+                    "sizes": []
+                },
+                "flex_justify_content": "center",
+                "flex_align_items": "center",
+                "background_background": "classic",
+                "background_image": {
+                    "url": "https:\/\/foliokit.wpolive.com\/wp-content\/uploads\/2024\/01\/home-2-bg.jpg",
+                    "id": 365,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_position": "center center",
+                "background_attachment": "scroll",
+                "background_repeat": "no-repeat",
+                "background_size": "cover"
+            },
+            "elements": [
+                {
+                    "id": "34030f9c",
+                    "settings": {
+                        "title": "404 Error",
+                        "title_color": "#FFFFFF",
+                        "__globals__": {
+                            "title_color": "globals\/colors?id=dd89dd0",
+                            "typography_typography": "globals\/typography?id=13cd2a4"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "25dd209",
+                    "settings": {
+                        "view": "inline",
+                        "icon_list": [
+                            {
+                                "text": "Home",
+                                "selected_icon": {
+                                    "value": "",
+                                    "library": ""
+                                },
+                                "_id": "24fb14c",
+                                "link": {
+                                    "url": "https:\/\/foliokit.wpolive.com\/",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": ""
+                                }
+                            },
+                            {
+                                "text": "",
+                                "selected_icon": {
+                                    "value": "jki jki-slash-solid",
+                                    "library": "jkiticon"
+                                },
+                                "_id": "df5a4f8"
+                            },
+                            {
+                                "text": "404 Not Found",
+                                "selected_icon": {
+                                    "value": "",
+                                    "library": ""
+                                },
+                                "_id": "c4ed727",
+                                "link": {
+                                    "url": "#",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": ""
+                                }
+                            }
+                        ],
+                        "space_between": {
+                            "unit": "px",
+                            "size": 8,
+                            "sizes": []
+                        },
+                        "icon_align": "center",
+                        "icon_size": {
+                            "unit": "px",
+                            "size": 23,
+                            "sizes": []
+                        },
+                        "__globals__": {
+                            "text_color": "globals\/colors?id=dd89dd0",
+                            "icon_color": "globals\/colors?id=dd89dd0",
+                            "icon_typography_typography": "globals\/typography?id=text",
+                            "text_color_hover": "globals\/colors?id=primary"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "icon-list",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "1ce6db51",
+            "settings": {
+                "flex_direction": "column",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 1320,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "100",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "70",
+                    "right": "0",
+                    "bottom": "70",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "0",
+                    "bottom": "50",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "21570295",
+                    "settings": {
+                        "image": {
+                            "id": 1236,
+                            "url": "https:\/\/foliokit.wpolive.com\/wp-content\/uploads\/2024\/01\/error404.png"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "image",
+                    "elType": "widget"
+                },
+                {
+                    "id": "75159357",
+                    "settings": {
+                        "title": "Oops! Page Not Found!",
+                        "align": "center",
+                        "_margin": {
+                            "unit": "px",
+                            "top": "55",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "__globals__": {
+                            "typography_typography": "globals\/typography?id=50c8383",
+                            "title_color": "globals\/colors?id=accent"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "1573d947",
+                    "settings": {
+                        "editor": "We\u2019re sorry but we can\u2019t seem to find the page you requested. This might be because you have typed the web address incorrectly.",
+                        "align": "center",
+                        "_margin": {
+                            "unit": "px",
+                            "top": "10",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_element_width": "initial",
+                        "_element_custom_width": {
+                            "unit": "%",
+                            "size": 70
+                        },
+                        "_flex_align_self": "center",
+                        "_flex_size": "none",
+                        "__globals__": {
+                            "text_color": "globals\/colors?id=text"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "2cd6f395",
+                    "settings": {
+                        "text": "Back to home",
+                        "__globals__": {
+                            "button_text_color": "globals\/colors?id=dd89dd0",
+                            "background_color": "globals\/colors?id=primary",
+                            "button_background_hover_color": "globals\/colors?id=cda14e3",
+                            "typography_typography": "globals\/typography?id=1f08176"
+                        },
+                        "align": "center"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "button",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ]
+}

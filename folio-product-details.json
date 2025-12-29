@@ -1,0 +1,1031 @@
+{
+    "version": "0.4",
+    "title": "Folio-Product Details",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "79bd6a67",
+            "settings": {
+                "flex_direction": "column",
+                "min_height": {
+                    "unit": "px",
+                    "size": 400,
+                    "sizes": []
+                },
+                "flex_justify_content": "center",
+                "flex_align_items": "center",
+                "background_background": "classic",
+                "background_image": {
+                    "url": "https:\/\/foliokit.wpolive.com\/wp-content\/uploads\/2024\/01\/home-2-bg.jpg",
+                    "id": 365,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_position": "center center",
+                "background_attachment": "scroll",
+                "background_repeat": "no-repeat",
+                "background_size": "cover"
+            },
+            "elements": [
+                {
+                    "id": "bd5335e",
+                    "settings": {
+                        "title": "Minimalist Theme",
+                        "title_color": "#FFFFFF",
+                        "__globals__": {
+                            "title_color": "globals\/colors?id=dd89dd0",
+                            "typography_typography": "globals\/typography?id=13cd2a4"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "37a063c5",
+                    "settings": {
+                        "view": "inline",
+                        "icon_list": [
+                            {
+                                "text": "Home",
+                                "selected_icon": {
+                                    "value": "",
+                                    "library": ""
+                                },
+                                "_id": "24fb14c",
+                                "link": {
+                                    "url": "https:\/\/foliokit.wpolive.com\/",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": ""
+                                }
+                            },
+                            {
+                                "text": "",
+                                "selected_icon": {
+                                    "value": "jki jki-slash-solid",
+                                    "library": "jkiticon"
+                                },
+                                "_id": "df5a4f8"
+                            },
+                            {
+                                "text": "Project",
+                                "selected_icon": {
+                                    "value": "",
+                                    "library": ""
+                                },
+                                "_id": "c4ed727",
+                                "link": {
+                                    "url": "#",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": ""
+                                }
+                            }
+                        ],
+                        "space_between": {
+                            "unit": "px",
+                            "size": 8,
+                            "sizes": []
+                        },
+                        "icon_align": "center",
+                        "icon_size": {
+                            "unit": "px",
+                            "size": 23,
+                            "sizes": []
+                        },
+                        "__globals__": {
+                            "text_color": "globals\/colors?id=dd89dd0",
+                            "icon_color": "globals\/colors?id=dd89dd0",
+                            "icon_typography_typography": "globals\/typography?id=text",
+                            "text_color_hover": "globals\/colors?id=primary"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "icon-list",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "79ed4617",
+            "settings": {
+                "flex_direction": "column",
+                "width": {
+                    "unit": "%",
+                    "size": 52.547
+                },
+                "width_tablet": {
+                    "unit": "px",
+                    "size": 728,
+                    "sizes": []
+                },
+                "margin_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 840,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "100",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "70",
+                    "right": "10",
+                    "bottom": "70",
+                    "left": "10",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "10",
+                    "bottom": "50",
+                    "left": "10",
+                    "isLinked": false
+                },
+                "_flex_size": "none",
+                "_element_width": "initial"
+            },
+            "elements": [
+                {
+                    "id": "b66d340",
+                    "settings": {
+                        "image": {
+                            "id": 1702,
+                            "url": "https:\/\/foliokit.wpolive.com\/wp-content\/uploads\/2024\/01\/Minimalist-1.jpg",
+                            "alt": "",
+                            "source": "library",
+                            "size": ""
+                        },
+                        "image_size": "full",
+                        "css_filters_css_filter": "custom",
+                        "css_filters_brightness": {
+                            "unit": "px",
+                            "size": 60,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "image",
+                    "elType": "widget"
+                },
+                {
+                    "id": "3209d4b6",
+                    "settings": {
+                        "sg_video_button_title": "Play Video",
+                        "sg_video_button_icon": {
+                            "value": "jki jki-play-button-light",
+                            "library": "jkiticon"
+                        },
+                        "sg_video_url": "https:\/\/www.youtube.com\/watch?v=iSbzh0r9IV4&source_ve_path=Mjg2NjY&feature=emb_logo",
+                        "st_button_icon_size_responsive": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "st_button_height_responsive": {
+                            "unit": "px",
+                            "size": 46,
+                            "sizes": []
+                        },
+                        "st_button_width_responsive": {
+                            "unit": "px",
+                            "size": 46,
+                            "sizes": []
+                        },
+                        "st_button_line_height_responsive": {
+                            "unit": "px",
+                            "size": 52,
+                            "sizes": []
+                        },
+                        "st_button_normal_background_background_background": "classic",
+                        "st_border_normal_border_border_border": "solid",
+                        "st_border_normal_border_border_width": {
+                            "unit": "px",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        },
+                        "__globals__": {
+                            "st_button_normal_text_color_responsive": "globals\/colors?id=accent",
+                            "st_button_normal_glow_color_responsive": "globals\/colors?id=dd89dd0",
+                            "st_button_normal_background_background_color": "globals\/colors?id=dd89dd0",
+                            "st_border_normal_border_border_color": "globals\/colors?id=dd89dd0"
+                        },
+                        "_animation": "zoomIn",
+                        "animation_duration": "slow",
+                        "_animation_delay": 800,
+                        "_position": "absolute",
+                        "_offset_x": {
+                            "size": 940,
+                            "unit": "px"
+                        },
+                        "_offset_x_tablet": {
+                            "size": 359,
+                            "unit": "px"
+                        },
+                        "_offset_x_mobile": {
+                            "size": 155,
+                            "unit": "px"
+                        },
+                        "_offset_y": {
+                            "size": 328,
+                            "unit": "px"
+                        },
+                        "_offset_y_tablet": {
+                            "size": 266,
+                            "unit": "px"
+                        },
+                        "_offset_y_mobile": {
+                            "size": 126,
+                            "unit": "px"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "jkit_video_button",
+                    "elType": "widget"
+                },
+                {
+                    "id": "45552d1",
+                    "settings": {
+                        "flex_direction": "row",
+                        "flex_gap": {
+                            "column": "0",
+                            "row": "0",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 0
+                        },
+                        "margin": {
+                            "unit": "px",
+                            "top": "30",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "margin_mobile": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "box_shadow_box_shadow_type": "yes",
+                        "box_shadow_box_shadow": {
+                            "horizontal": 0,
+                            "vertical": 5,
+                            "blur": 15,
+                            "spread": 0,
+                            "color": "rgba(68, 68, 68, 0.1)"
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "1e0f908a",
+                            "settings": {
+                                "flex_justify_content": "center",
+                                "flex_align_items": "center",
+                                "flex_gap": {
+                                    "column": "0",
+                                    "row": "0",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 0
+                                },
+                                "background_background": "classic",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "40",
+                                    "right": "40",
+                                    "bottom": "40",
+                                    "left": "40",
+                                    "isLinked": true
+                                },
+                                "__globals__": {
+                                    "background_color": ""
+                                },
+                                "border_width": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "1",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "box_shadow_box_shadow": {
+                                    "horizontal": 0,
+                                    "vertical": 0,
+                                    "blur": 10,
+                                    "spread": 0,
+                                    "color": "rgba(68, 68, 68, 0.1)"
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "19b87f15",
+                                    "settings": {
+                                        "editor": "Client Name",
+                                        "__globals__": {
+                                            "text_color": "globals\/colors?id=8900cd5"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "17e333a2",
+                                    "settings": {
+                                        "title": "Robert William",
+                                        "title_color": "#070640",
+                                        "__globals__": {
+                                            "title_color": "globals\/colors?id=cda14e3",
+                                            "typography_typography": "globals\/typography?id=ebcfa6f"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "b1ac0bd",
+                                    "settings": {
+                                        "text": "Divider",
+                                        "gap": {
+                                            "unit": "px",
+                                            "size": 0,
+                                            "sizes": []
+                                        },
+                                        "_element_width": "initial",
+                                        "_element_custom_width": {
+                                            "unit": "%",
+                                            "size": 23,
+                                            "sizes": []
+                                        },
+                                        "_position": "absolute",
+                                        "_offset_orientation_h": "end",
+                                        "_transform_rotate_popover": "transform",
+                                        "_transform_rotateZ_effect": {
+                                            "unit": "px",
+                                            "size": 90,
+                                            "sizes": []
+                                        },
+                                        "_transform_translate_popover": "transform",
+                                        "_transform_translateX_effect": {
+                                            "unit": "px",
+                                            "size": 75,
+                                            "sizes": []
+                                        },
+                                        "_transform_translateY_effect": {
+                                            "unit": "px",
+                                            "size": -33,
+                                            "sizes": []
+                                        },
+                                        "hide_mobile": "hidden-mobile",
+                                        "__globals__": {
+                                            "color": "globals\/colors?id=f18daf8"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "divider",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "1bbff14c",
+                            "settings": {
+                                "flex_justify_content": "center",
+                                "flex_align_items": "center",
+                                "flex_gap": {
+                                    "column": "0",
+                                    "row": "0",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 0
+                                },
+                                "background_background": "classic",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "40",
+                                    "right": "40",
+                                    "bottom": "40",
+                                    "left": "40",
+                                    "isLinked": true
+                                },
+                                "__globals__": {
+                                    "background_color": ""
+                                },
+                                "margin_mobile": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "673636f",
+                                    "settings": {
+                                        "editor": "Project Value",
+                                        "__globals__": {
+                                            "text_color": "globals\/colors?id=8900cd5"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "502f7057",
+                                    "settings": {
+                                        "title": "$500",
+                                        "title_color": "#070640",
+                                        "__globals__": {
+                                            "title_color": "globals\/colors?id=cda14e3",
+                                            "typography_typography": "globals\/typography?id=ebcfa6f"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "719a1dc5",
+                                    "settings": {
+                                        "text": "Divider",
+                                        "gap": {
+                                            "unit": "px",
+                                            "size": 0,
+                                            "sizes": []
+                                        },
+                                        "_element_width": "initial",
+                                        "_element_custom_width": {
+                                            "unit": "%",
+                                            "size": 23,
+                                            "sizes": []
+                                        },
+                                        "_position": "absolute",
+                                        "_offset_orientation_h": "end",
+                                        "_transform_rotate_popover": "transform",
+                                        "_transform_rotateZ_effect": {
+                                            "unit": "px",
+                                            "size": 90,
+                                            "sizes": []
+                                        },
+                                        "_transform_translate_popover": "transform",
+                                        "_transform_translateX_effect": {
+                                            "unit": "px",
+                                            "size": 75,
+                                            "sizes": []
+                                        },
+                                        "_transform_translateY_effect": {
+                                            "unit": "px",
+                                            "size": -33,
+                                            "sizes": []
+                                        },
+                                        "hide_mobile": "hidden-mobile",
+                                        "__globals__": {
+                                            "color": "globals\/colors?id=f18daf8"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "divider",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "20b1fbb",
+                            "settings": {
+                                "flex_justify_content": "center",
+                                "flex_align_items": "center",
+                                "flex_gap": {
+                                    "column": "0",
+                                    "row": "0",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 0
+                                },
+                                "background_background": "classic",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "40",
+                                    "right": "40",
+                                    "bottom": "40",
+                                    "left": "40",
+                                    "isLinked": true
+                                },
+                                "__globals__": {
+                                    "background_color": "globals\/colors?id=c70e22c"
+                                },
+                                "margin_mobile": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "1b7ba19e",
+                                    "settings": {
+                                        "editor": "Date",
+                                        "__globals__": {
+                                            "text_color": "globals\/colors?id=8900cd5"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "1fe02802",
+                                    "settings": {
+                                        "title": "25 Dec 2024",
+                                        "title_color": "#070640",
+                                        "__globals__": {
+                                            "title_color": "globals\/colors?id=cda14e3",
+                                            "typography_typography": "globals\/typography?id=ebcfa6f"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "2a658695",
+                    "settings": {
+                        "editor": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet.",
+                        "_margin": {
+                            "unit": "px",
+                            "top": "30",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_element_width": "initial",
+                        "_element_width_mobile": "initial",
+                        "_element_custom_width": {
+                            "unit": "%",
+                            "size": 93.14
+                        },
+                        "_element_custom_width_mobile": {
+                            "unit": "px",
+                            "size": 330.828
+                        },
+                        "_flex_size": "none"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "297dae8f",
+                    "settings": {
+                        "editor": "It uses a dictionary of over 200 Latin words, combined with a handful of model sentence structures, to generate Lorem Ipsum which looks reasonable. The generated Lorem Ipsum is therefore always free from repetition, injected humour,sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined.",
+                        "_margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_element_width": "initial",
+                        "_element_width_mobile": "initial",
+                        "_element_custom_width": {
+                            "unit": "%",
+                            "size": 93.376
+                        },
+                        "_element_custom_width_mobile": {
+                            "unit": "px",
+                            "size": 347.594
+                        },
+                        "_flex_size": "none"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "text-editor",
+                    "elType": "widget"
+                },
+                {
+                    "id": "3516c98e",
+                    "settings": {
+                        "flex_direction": "row",
+                        "margin": {
+                            "unit": "px",
+                            "top": "10",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "5b0240a6",
+                            "settings": {
+                                "image": {
+                                    "id": 1641,
+                                    "url": "https:\/\/foliokit.wpolive.com\/wp-content\/uploads\/2024\/01\/white-sneakers-on-pink-background-BCC3SX5.jpg",
+                                    "alt": "",
+                                    "source": "library",
+                                    "size": ""
+                                },
+                                "image_size": "full"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "51ff57ce",
+                            "settings": {
+                                "image": {
+                                    "id": 1698,
+                                    "url": "https:\/\/foliokit.wpolive.com\/wp-content\/uploads\/2024\/01\/Product-single.jpg",
+                                    "alt": "",
+                                    "source": "library",
+                                    "size": ""
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "4ad471e",
+                    "settings": {
+                        "flex_direction": "row",
+                        "flex_gap_mobile": {
+                            "column": "0",
+                            "row": "0",
+                            "isLinked": false,
+                            "unit": "px",
+                            "size": 0
+                        },
+                        "background_background": "classic",
+                        "border_radius": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "30",
+                            "bottom": "30",
+                            "left": "30",
+                            "isLinked": false
+                        },
+                        "margin": {
+                            "unit": "px",
+                            "top": "40",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "margin_mobile": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "40",
+                            "right": "0",
+                            "bottom": "40",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding_mobile": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                        },
+                        "__globals__": {
+                            "background_color": "globals\/colors?id=primary"
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "3e20b60d",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 9.998
+                                },
+                                "flex_align_items_mobile": "flex-start",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_flex_align_self_mobile": "flex-start",
+                                "_flex_size": "none",
+                                "_element_width": "initial"
+                            },
+                            "elements": [
+                                {
+                                    "id": "7514e156",
+                                    "settings": {
+                                        "selected_icon": {
+                                            "value": "jki jki-quote-left-solid",
+                                            "library": "jkiticon"
+                                        },
+                                        "__globals__": {
+                                            "primary_color": "globals\/colors?id=0390e9b"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "icon",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "4ffd5f22",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 87.195
+                                },
+                                "padding_mobile": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_flex_size": "none",
+                                "_element_width": "initial"
+                            },
+                            "elements": [
+                                {
+                                    "id": "691a7bca",
+                                    "settings": {
+                                        "editor": "Sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary net Essential book for you.",
+                                        "_element_width": "initial",
+                                        "_element_width_mobile": "initial",
+                                        "_element_custom_width": {
+                                            "unit": "%",
+                                            "size": 88.921
+                                        },
+                                        "_element_custom_width_mobile": {
+                                            "unit": "px",
+                                            "size": 301.859
+                                        },
+                                        "_flex_size": "none",
+                                        "__globals__": {
+                                            "typography_typography": "globals\/typography?id=secondary",
+                                            "text_color": "globals\/colors?id=dd89dd0"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "3707ea15",
+                                    "settings": {
+                                        "text": "Robert Luee Happy",
+                                        "background_color": "#12112700",
+                                        "border_radius": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "text_padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_margin": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "__globals__": {
+                                            "typography_typography": "globals\/typography?id=a21f364",
+                                            "button_text_color": "globals\/colors?id=dd89dd0",
+                                            "hover_color": "globals\/colors?id=8392272"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "button",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "40c081f1",
+                    "settings": {
+                        "tabs": [
+                            {
+                                "tab_title": "How Adept Are You at Investing?",
+                                "tab_content": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Lorem Ipsum is that it has a more-or-less normal.",
+                                "_id": "1d70dcc"
+                            },
+                            {
+                                "tab_title": "How to you can start your own agency?",
+                                "tab_content": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Lorem Ipsum is that it has a more-or-less normal.",
+                                "_id": "dec718d"
+                            },
+                            {
+                                "tab_title": "How to Retire Forever on a Fixed Chunk of Money?",
+                                "tab_content": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Lorem Ipsum is that it has a more-or-less normal.",
+                                "_id": "486a887"
+                            },
+                            {
+                                "tab_title": "What is the main issue of breaking the team?",
+                                "tab_content": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Lorem Ipsum is that it has a more-or-less normal.",
+                                "_id": "2f4bfce"
+                            },
+                            {
+                                "tab_title": "How the 0.001% invest?",
+                                "tab_content": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Lorem Ipsum is that it has a more-or-less normal.",
+                                "_id": "3284c52"
+                            }
+                        ],
+                        "selected_icon": {
+                            "value": "fas fa-chevron-down",
+                            "library": "fa-solid"
+                        },
+                        "selected_active_icon": {
+                            "value": "fas fa-chevron-up",
+                            "library": "fa-solid"
+                        },
+                        "title_padding": {
+                            "unit": "px",
+                            "top": "30",
+                            "right": "30",
+                            "bottom": "30",
+                            "left": "30",
+                            "isLinked": true
+                        },
+                        "icon_align": "right",
+                        "_margin": {
+                            "unit": "px",
+                            "top": "40",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "__globals__": {
+                            "title_typography_typography": "globals\/typography?id=cd3ca8d",
+                            "tab_active_color": "globals\/colors?id=primary",
+                            "title_color": "globals\/colors?id=accent"
+                        },
+                        "title_padding_mobile": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                        },
+                        "_margin_mobile": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_box_shadow_box_shadow_type": "yes",
+                        "_box_shadow_box_shadow": {
+                            "horizontal": 0,
+                            "vertical": 5,
+                            "blur": 15,
+                            "spread": 0,
+                            "color": "rgba(68, 68, 68, 0.1)"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "accordion",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": true,
+            "elType": "container"
+        }
+    ]
+}
